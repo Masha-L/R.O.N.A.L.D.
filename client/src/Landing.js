@@ -113,7 +113,7 @@ export class Landing extends Component {
         <div className="start-button-wrapper">
         <button className="start-button" onClick={this.props.onClick}>
           <Typist cursor={{ hideWhenDone: true }} >
-            start   >>
+            start   &gt;&gt;
           </Typist>
         </button>
       </div>
